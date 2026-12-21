@@ -3,7 +3,7 @@ name = "persona"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "kangminsung",email = "nonasking@gmail.com"}
+    {name = "nonasking",email = "nonasking@gmail.com"}
 ]
 requires-python = ">=3.12"
 dependencies = [
